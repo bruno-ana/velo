@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('aa web app deve estar online', async ({ page }) => {
+test('web app deve estar online', async ({ page }) => {
   await page.goto('http://localhost:5173/');
 
 
